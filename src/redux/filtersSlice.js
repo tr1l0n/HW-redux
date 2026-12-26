@@ -2,10 +2,10 @@ import { createSlice } from "@reduxjs/toolkit";
 
 const filtersSlice = createSlice({
     name: "filters",
-    initialState: { query: "" },
+    initialState: { filters: "" },
     reducers: {
         addQuery: (state, action) => {
-            state.query = action.payload
+            state.filters = action.payload
         }
     }
 })

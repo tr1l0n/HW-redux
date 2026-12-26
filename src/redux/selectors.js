@@ -1,2 +1,2 @@
-export const getContacts = (state) => state.contacts
-export const getQuery = (state) => state.query.query
+export const getContacts = (state) => state.contacts.items
+export const getFilters = (state) => state.filters.filters

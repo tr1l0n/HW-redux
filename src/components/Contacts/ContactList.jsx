@@ -1,11 +1,12 @@
 import { useDispatch, useSelector } from "react-redux";
-import { getContacts, getQuery } from "../../redux/selectors";
+import { getContacts, getFilters } from "../../redux/selectors";
 import { deleteContact } from "../../redux/contactsSlice";
 
 export function ContactList() {
-    const contacts = useSelector(getContacts);
-    const query = useSelector(getQuery);
-    const filteredContacts = contacts.filter(contact => contact.name.toLowerCase().includes(query.toLowerCase()));
+  const contacts = useSelector(getContacts);
+  console.log(contacts)
+    const filters = useSelector(getFilters);
+    const filteredContacts = contacts.filter(contact => contact.name.toLowerCase().includes(filters.toLowerCase()));
   const dispatch = useDispatch();
   return (
     <ul>
